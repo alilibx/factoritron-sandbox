@@ -1,0 +1,11 @@
+{
+  "name": "factoritron-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Throwaway repo for testing agent factory permissions",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
