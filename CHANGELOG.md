@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/alilibx/factoritron-sandbox/compare/v0.4.0...v0.5.0) (2026-12-16)
+
+
+### Features
+
+* add proof 1797454577865 ([8f670f6](https://github.com/alilibx/factoritron-sandbox/commit/8f670f6f3f92da4cb4f53ebcbfbab7db0d9c79db))
+
 ## [0.4.0](https://github.com/alilibx/factoritron-sandbox/compare/v0.3.0...v0.4.0) (2026-12-16)
 
 
